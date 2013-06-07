@@ -1,1 +1,0 @@
-[https://github.com/github/objective-c-conventions](https://github.com/github/objective-c-conventions)
