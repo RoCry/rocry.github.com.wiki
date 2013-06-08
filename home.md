@@ -26,6 +26,7 @@
 * [http://www.sagtau.com/quicklookjson.html](http://www.sagtau.com/quicklookjson.html)
 
 #### 重新打开系统自带的sites功能
+```
 sudo vi /etc/apache2/users/`whoami`.conf
 <Directory "/Users/rocry/Sites/">
 Options Indexes MultiViews
@@ -41,6 +42,7 @@ http://localhost/~rocry
 sudo apachectl start
 sudo apachectl stop
 sudo apachectl restart
+```
 
 
 #### Misc
