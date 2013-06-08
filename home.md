@@ -1,7 +1,14 @@
 # RoCry's Wiki
-## SoftwareDevelopment
-* [Cocoa/Cocoa Touch](#cocoa)
-* [Objective-C](#objectivec)
+## Menu
+* [SoftwareDevelopment](#dev)
+  * [Cocoa/Cocoa Touch](#cocoa)
+  * [Objective-C](#objectivec) 
+* [Tips](#tips)
+  * [Mac](#tips-mac)
+  * [Other Tips](#tips-other)
+
+## <a id="dev">SoftwareDevelopment
+
 
 ### <a id="cocoa">Cocoa/Cocoa Touch
 
@@ -11,9 +18,9 @@
   * [http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf](http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf)
 
 
-## Tips
+## <a id="tips">Tips
 
-### Mac
+### <a id="mac">Mac
 
 #### QuickLook Plugins
 把文件放在/Library/QuickLook即可, qlmanage -r可以重启quicklook
@@ -53,7 +60,7 @@ sudo apachectl restart
 * 显示隐藏文件
   * defaults write com.apple.finder AppleShowAllFiles -bool true
 
-### Other Tips
+### <a id="tips-other">Other Tips
 #### 保留微信上的语音
 使用HexEdit.app（16进制文件编辑器）打开aud文件，在文件头增加如下代码：
 0x2321414d520a
