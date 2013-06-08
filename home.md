@@ -25,6 +25,24 @@
 * [https://github.com/Nyx0uf/qlImageSize](https://github.com/Nyx0uf/qlImageSize)
 * [http://www.sagtau.com/quicklookjson.html](http://www.sagtau.com/quicklookjson.html)
 
+#### 重新打开系统自带的sites功能
+sudo vi /etc/apache2/users/`whoami`.conf
+<Directory "/Users/rocry/Sites/">
+Options Indexes MultiViews
+AllowOverride All
+Order allow,deny
+Allow from all
+</Directory>
+
+sudo apachectl restart
+
+http://localhost/~rocry
+
+sudo apachectl start
+sudo apachectl stop
+sudo apachectl restart
+
+
 #### Misc
 * /Library/Dictionaries //字典保存的地方
 * ~/Library/Application Support/ //iPhone 模拟器路径
@@ -35,17 +53,9 @@
 
 ### Other Tips
 #### 保留微信上的语音
-
-首先使用类似iExplorer的手机文件浏览软件连接你的手机，打开Apps-微信，找到Audio文件夹，导出到Mac的文件系统里。
-你会发现该文件夹下有很多后缀为aud的文件，如何播放aud格式的音频文件呢？
-
 使用HexEdit.app（16进制文件编辑器）打开aud文件，在文件头增加如下代码：
-
 0x2321414d520a
-
 实际上就是在文件头增加了#!AMR\n，表明这是一个AMR文件。
 然后把文件后缀由aud改为amr即可正常播放。
-
 如果需要批量命名，可以打开终端程序（应用程序-实用工具-终端），找到文件位置，输入如下批量shell命令：
 for var in *.aud; do mv “$var” “${var%}.amr”;done
-
