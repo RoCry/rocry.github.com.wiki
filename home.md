@@ -1,18 +1,18 @@
 # RoCry's Wiki
 ## Menu
 * [SoftwareDevelopment](#dev)
-  * [Cocoa/Cocoa Touch](#cocoa)
-  * [Objective-C](#objectivec) 
+  * [Cocoa/Cocoa Touch](#dev-cocoa)
+  * [Objective-C](#dev-objectivec) 
 * [Tips](#tips)
   * [Mac](#tips-mac)
   * [Other Tips](#tips-other)
 
+----
 ## <a id="dev">SoftwareDevelopment
 
+### <a id="dev-cocoa">Cocoa/Cocoa Touch
 
-### <a id="cocoa">Cocoa/Cocoa Touch
-
-### <a id="objectivec">Objective-C
+### <a id="dev-objectivec">Objective-C
 * OC代码风格
   * [https://github.com/github/objective-c-conventions](https://github.com/github/objective-c-conventions)
   * [http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf](http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf)
@@ -20,7 +20,7 @@
 
 ## <a id="tips">Tips
 
-### <a id="mac">Mac
+### <a id="tips-mac">Mac
 
 #### QuickLook Plugins
 把文件放在/Library/QuickLook即可, qlmanage -r可以重启quicklook
