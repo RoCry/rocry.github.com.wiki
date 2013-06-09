@@ -16,6 +16,7 @@
 * OC代码风格
   * [https://github.com/github/objective-c-conventions](https://github.com/github/objective-c-conventions)
   * [http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf](http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf)
+  * 在Compiler Flags里面加上**-w**可以ignore warnings, 同理还有类似-Wno-unused-parameter之类的
 
 
 ## <a id="tips">Tips
