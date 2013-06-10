@@ -1,10 +1,40 @@
 #Rummikub Protocol
 
+##Basic
+0~105 represent the tiles
+```objectivec
+static inline CardColor ColorForTag(NSInteger tag){
+    switch (tag / 13 % 4) {
+        case 0:
+            return 'K';
+        case 1:
+            return 'B';
+        case 2:
+            return 'R';
+        case 3:
+            return 'O';
+    }
+    return -1;
+}
+
+static inline NSString * ColorLowerCaseFullName(char color) {
+    switch (color) {
+        case 'K': return @"black";
+        case 'B': return @"blue";
+        case 'R': return @"red";
+        case 'O': return @"orange";
+    }
+    return nil;
+}
+104,105 are jokers
+```
+
 ##Common
 1. Use CRLF as separator
 2. Error message
 {
-    "error": "Validation Failed"
+    "error": "Validation Failed",
+    "code": 1
 }
 3. Simply notify
 {
