@@ -48,6 +48,7 @@ static inline NSString * ColorLowerCaseFullName(char color) {
 4. Updates
 ```
 {
+    // 每当有人做出动作之后群发update的消息, 此时根据turn_count, your_index, player_count来判断是轮到谁出牌
     // if the desk_tiles == nil, means no change and the player get a card
     "desk_tiles":[1,2,3,-1,1,2,3,4,5,-1], 
     "turn_count":1,
@@ -59,13 +60,15 @@ static inline NSString * ColorLowerCaseFullName(char color) {
 5. Hand Tiles
 ```
 {
-    "hand_tiles":[7],
+    // 返回的手牌
+    "resp_hand_tiles":[7],
     "type":"response"
 }
 ```
 6. Request
 ```
 {
+    // 向服务器请求一张或者多张手牌
     "req_hand_tile":1, //14
     "type":"request"
 }
