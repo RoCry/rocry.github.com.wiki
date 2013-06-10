@@ -57,6 +57,7 @@ static inline NSString * ColorLowerCaseFullName(char color) {
 }
 ```
 5. Hand Tiles
+```
 {
     "hand_tiles":[7],
     "type":"response"
