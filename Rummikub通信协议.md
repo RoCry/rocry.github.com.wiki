@@ -3,6 +3,7 @@
 ##Basic
 0~105 represent the tiles
 ```objectivec
+//104,105 are jokers, and jokers
 static inline CardColor ColorForTag(NSInteger tag){
     switch (tag / 13 % 4) {
         case 0:
@@ -26,21 +27,26 @@ static inline NSString * ColorLowerCaseFullName(char color) {
     }
     return nil;
 }
-104,105 are jokers
 ```
 
 ##Common
 1. Use CRLF as separator
 2. Error message
+```
 {
     "error": "Validation Failed",
     "code": 1
 }
+```
 3. Simply notify
+```
 {
-    "notify": "Please ready!"
+    "notify": "Please ready!", 
+    "type": "notify"
 }
+```
 4. Updates
+```
 {
     // if the desk_tiles == nil, means no change and the player get a card
     "desk_tiles":[1,2,3,-1,1,2,3,4,5,-1], 
@@ -49,16 +55,20 @@ static inline NSString * ColorLowerCaseFullName(char color) {
     "player_count":2~4,
     "type":"update"
 }
+```
 5. Hand Tiles
 {
     "hand_tiles":[7],
     "type":"response"
 }
+```
 6. Request
+```
 {
     "req_hand_tile":1, //14
     "type":"request"
 }
+```
 
 ##iOS Device as Server+Client Duty
 1. Delivery every client (including self) the initial tiles
