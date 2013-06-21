@@ -64,6 +64,7 @@ sudo apachectl restart
   * defaults write com.apple.finder _FXShowPosixPathInTitle -bool YES
 * 显示隐藏文件
   * defaults write com.apple.finder AppleShowAllFiles -bool true
+* KeyRemap4MacBook可以改键盘的键位
 
 ### <a id="tips-other">Other Tips
 #### 保留微信上的语音
