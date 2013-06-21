@@ -19,8 +19,15 @@
   * [http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf](http://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.pdf)
   * 在Compiler Flags里面加上**-w**可以ignore warnings, 同理还有类似-Wno-unused-parameter之类的
 
-### <a id="dev-tools"> Tools
+### <a id="dev-tools"> Tools/Tips
 * [https://github.com/thoughtbot/liftoff](https://github.com/thoughtbot/liftoff)
+* 打印所有方法
+
+```
+#import <objc/runtime.h>
+instrumentObjcMessageSends(YES);
+tail -f /tmp/msgSends-83278
+```
 
 
 ## <a id="tips">Tips
