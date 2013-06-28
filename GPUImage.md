@@ -1,0 +1,2 @@
+坑:
+用GPUImage拍摄的视频再用GPUImage处理会有问题
