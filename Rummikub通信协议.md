@@ -49,8 +49,9 @@ static inline NSString * ColorLowerCaseFullName(char color) {
 ```
 {
     // 每当有人做出动作之后群发update的消息, 此时根据turn_count, your_index, player_count来判断是轮到谁出牌
+    // 用-1来当分隔符
     // if the desk_tiles == nil, means no change and the player get a card
-    "desk_tiles":[[1,2,3],[1,2,3,4,5]], 
+    "desk_tiles":[1,2,3,-1,10,11,12,13], 
     "turn_count":1,
     "your_id":1~3,
     "player_count":2~4,
