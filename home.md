@@ -81,3 +81,11 @@ sudo apachectl restart
 然后把文件后缀由aud改为amr即可正常播放。
 如果需要批量命名，可以打开终端程序（应用程序-实用工具-终端），找到文件位置，输入如下批量shell命令：
 for var in *.aud; do mv “$var” “${var%}.amr”;done
+
+#### Git
+### Git Daemon
+```
+cd .git/
+touch git-daemon-export-ok
+git daemon --reuseaddr --base-path=SUPER_PROJECT_PATH SUPER_PROJECT_PATH
+```
