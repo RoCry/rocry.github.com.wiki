@@ -17,6 +17,9 @@ if vol < 10 then # 0 is min
 else
     set volume output volume (vol - 10)
 end if
+
+-- run shell script
+do shell script "afplay /System/Library/LoginPlugins/BezelServices.loginPlugin/Contents/Resources/volume.aiff > /dev/null 2>&1 &"
 ```
 
 ```
@@ -24,3 +27,9 @@ end if
 tell application "Finder" to sleep
 ```
 
+```
+-- 
+tell application "System Events"
+	keystroke VolumUp
+end tell
+```
