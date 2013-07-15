@@ -18,6 +18,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 228 - Hidden Gems in Cocoa and Cocoa Touch
 
 3xx Services
+* 310 - Harnessing iOS to Create Magic in Your Apps
 
 4xx Tools
 * 400 - What’s New in Xcode 5
