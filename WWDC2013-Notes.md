@@ -15,7 +15,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 206 - Getting Started wtih UIKit Dynamics
 * 208 - What's New in iOS User Interface Design // **Skimming**
 * 214 - Customizing Your App's Appearance for iOS 7
-* 228 - Hidden Gems in Cocoa and Cocoa Touch // **NOT FINISH**
+* 228 - Hidden Gems in Cocoa and Cocoa Touch
 
 3xx Services
 
