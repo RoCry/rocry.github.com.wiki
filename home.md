@@ -28,6 +28,16 @@
 instrumentObjcMessageSends(YES);
 tail -f /tmp/msgSends-83278
 ```
+* 切换ChildViewController的步骤
+```
+1. Current detail controller: [current willMoveToParentViewController:nil]
+2. Next detail controller: [container addChildViewController:next]
+3. Next detail controller: [container.view addSubview:next.view]
+4. Current detail controller: [current.view removeFromSuperView]
+5. Current detail controller: [current removeFromParentViewController]
+6. Current detail controller: [current didMoveToParentViewController:nil]
+7. Next detail controller: [next didMoveToParentViewController:self]
+```
 
 
 ## <a id="tips">Tips
