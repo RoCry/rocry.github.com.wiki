@@ -92,6 +92,10 @@ sudo apachectl restart
 for var in *.aud; do mv “$var” “${var%}.amr”;done
 
 #### Git
+```
+// 新建一个没有commits的分支
+git checkout --orphan NEW_BRANCH_NAME
+```
 ### Git Daemon
 ```
 cd .git/
