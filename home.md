@@ -82,6 +82,12 @@ sudo apachectl restart
   * defaults write com.apple.finder AppleShowAllFiles -bool true
 * KeyRemap4MacBook可以改键盘的键位
 
+禁止spotlight对一个移动设备进行索引
+```
+# Mac OS X下在终端，进入到移动硬盘根目录：
+touch .metadata_never_index
+```
+
 ### <a id="tips-other">Other Tips
 #### 保留微信上的语音
 使用HexEdit.app（16进制文件编辑器）打开aud文件，在文件头增加如下代码：
