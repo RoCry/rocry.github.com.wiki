@@ -18,3 +18,6 @@ NSURL *baseURL = [NSURL URLWithString:@"http://example.com/v1/"] // http://examp
 [NSURL URLWithString:@"/foo/" relativeToURL:baseURL];                   // http://example.com/foo/
 [NSURL URLWithString:@"http://example2.com/" relativeToURL:baseURL];    // http://example2.com/
 ```
+
+## Xcode
+http://stackoverflow.com/questions/6910901/canonical-list-of-xcode-environment-variables
