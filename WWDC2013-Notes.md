@@ -29,7 +29,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 405 - // **Skimming**
 
 5xx Graphics and Game
-* 502 - Introduction to Sprite Kit // ing
+* 502 - Introduction to Sprite Kit
 * 503 - Designing Games with Sprite Kit // ing
 
 6xx Media
