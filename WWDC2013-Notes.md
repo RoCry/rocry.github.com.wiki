@@ -20,7 +20,8 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 228 - Hidden Gems in Cocoa and Cocoa Touch
 
 3xx Services
-* 306 - // **SKIPPED**
+* 304 - // What’s New in Map Kit **Skimming**
+* 306 - // What’s New in iTunes Connect **SKIPPED**
 * 310 - Harnessing iOS to Create Magic in Your Apps
 
 4xx Tools
