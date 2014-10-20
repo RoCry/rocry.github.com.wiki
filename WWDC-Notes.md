@@ -50,6 +50,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 
 2xx 
 * 202 - //
+* 219 - // skim
 * 229 - Advanced iOS Application Architecture and Patterns
 
 4xx
