@@ -61,4 +61,5 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 408 - Swift Playgrounds
 
 7xx
+* 706 - What’s New in Core Location
 * 711 - Keychain and Authentication  with Touch ID
