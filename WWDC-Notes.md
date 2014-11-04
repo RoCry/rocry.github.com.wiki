@@ -59,6 +59,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 403 - Intermediate Swift
 * 404 - Advanced Swift
 * 408 - Swift Playgrounds
+* 413 - hd_debugging_in_xcode_6
 
 7xx
 * 706 - What’s New in Core Location
