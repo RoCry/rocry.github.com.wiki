@@ -55,6 +55,10 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 229 - Advanced iOS Application Architecture and Patterns
 * 237 - hd_a_strategy_for_great_work // 鸡汤类
 
+3xx
+* 302 - hd_the_new_itunes_connect
+
+
 4xx
 * 401 - hd_whats_new_in_xcode_6 // tons of new useful skills // especially XCTests[Mesure]/
 * 402 - Introduction to Swift // **Skimmed**
