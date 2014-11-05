@@ -48,7 +48,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 101 - // **Skimed**
 * 103 - // **Skimed**
 
-2xx 
+2xx
 * 202 - //
 * 219 - // skim
 * 223 - Prototyping: Fake It Till You Make It
@@ -70,4 +70,4 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 
 7xx
 * 706 - What’s New in Core Location
-* 711 - Keychain and Authentication  with Touch ID
+* 711 - Keychain and Authentication with Touch ID
