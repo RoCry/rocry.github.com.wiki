@@ -53,6 +53,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 219 - // skim
 * 223 - Prototyping: Fake It Till You Make It
 * 229 - Advanced iOS Application Architecture and Patterns
+* 237 - hd_a_strategy_for_great_work // 鸡汤类
 
 4xx
 * 401 - hd_whats_new_in_xcode_6 // tons of new useful skills // especially XCTests[Mesure]/
