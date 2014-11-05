@@ -64,6 +64,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 402 - Introduction to Swift // **Skimmed**
 * 403 - Intermediate Swift
 * 404 - Advanced Swift
+* 406 - hd_integrating_swift_with_objective_c
 * 408 - Swift Playgrounds
 * 413 - hd_debugging_in_xcode_6
 
