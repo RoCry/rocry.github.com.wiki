@@ -50,6 +50,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 
 2xx
 * 202 - //
+* 205 - hd_creating_extensions_for_ios_and_os_x,_part_1
 * 219 - // skim
 * 223 - Prototyping: Fake It Till You Make It
 * 229 - Advanced iOS Application Architecture and Patterns
@@ -70,4 +71,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 
 7xx
 * 706 - What’s New in Core Location
+* 707 - hd_whats_new_in_foundation_networking // some new apis, SPDY, BackgroundTask
 * 711 - Keychain and Authentication with Touch ID
+* 713 - hd_whats_new_in_ios_notifications // local notification with core location? // **SKIMMED**
+* 717 - hd_kids_and_apps // lots of NOT to do // **SKIMMED
