@@ -50,7 +50,8 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 
 2xx
 * 202 - //
-* 205 - hd_creating_extensions_for_ios_and_os_x,_part_1
+* 205 - creating_extensions_for_ios_and_os_x,_part_1
+* 217 - creating_extensions_for_ios_and_os_x_part_2
 * 219 - // skim
 * 223 - Prototyping: Fake It Till You Make It
 * 229 - Advanced iOS Application Architecture and Patterns
