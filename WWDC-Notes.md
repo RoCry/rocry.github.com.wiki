@@ -55,24 +55,25 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 219 - // skim
 * 223 - Prototyping: Fake It Till You Make It
 * 229 - Advanced iOS Application Architecture and Patterns
-* 237 - hd_a_strategy_for_great_work // 鸡汤类
+* 237 - a_strategy_for_great_work // 鸡汤类
 
 3xx
-* 302 - hd_the_new_itunes_connect
+* 302 - the_new_itunes_connect
 
 
 4xx
-* 401 - hd_whats_new_in_xcode_6 // tons of new useful skills // especially XCTests[Mesure]/
+* 401 - whats_new_in_xcode_6 // tons of new useful skills // especially XCTests[Mesure]/
 * 402 - Introduction to Swift // **Skimmed**
 * 403 - Intermediate Swift
 * 404 - Advanced Swift
-* 406 - hd_integrating_swift_with_objective_c
+* 406 - integrating_swift_with_objective_c
 * 408 - Swift Playgrounds
-* 413 - hd_debugging_in_xcode_6
+* 413 - debugging_in_xcode_6
+* 416 - building_modern_frameworks
 
 7xx
 * 706 - What’s New in Core Location
-* 707 - hd_whats_new_in_foundation_networking // some new apis, SPDY, BackgroundTask
+* 707 - whats_new_in_foundation_networking // some new apis, SPDY, BackgroundTask
 * 711 - Keychain and Authentication with Touch ID
-* 713 - hd_whats_new_in_ios_notifications // local notification with core location? // **SKIMMED**
-* 717 - hd_kids_and_apps // lots of NOT to do // **SKIMMED
+* 713 - whats_new_in_ios_notifications // local notification with core location? // **SKIMMED**
+* 717 - kids_and_apps // lots of NOT to do // **SKIMMED
