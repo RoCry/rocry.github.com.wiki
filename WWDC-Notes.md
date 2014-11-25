@@ -55,6 +55,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 219 - // skim
 * 223 - Prototyping: Fake It Till You Make It
 * 229 - Advanced iOS Application Architecture and Patterns
+* 233 - sharing_code_between_ios_and_os_x // **Skimmed**
 * 237 - a_strategy_for_great_work // 鸡汤类
 
 3xx
@@ -70,6 +71,9 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 * 408 - Swift Playgrounds
 * 413 - debugging_in_xcode_6
 * 416 - building_modern_frameworks
+
+5xx
+* 506 - ensuring_continuity_between_your_app_and_web_site
 
 7xx
 * 706 - What’s New in Core Location
