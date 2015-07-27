@@ -84,6 +84,7 @@ _如果只有一个标题没有任何内容说明仅仅是看完了的_
 
 #WWDC 2015
 1xx
+* 106 - What's New in Swift
 
 2xx
 * 207 - WatchKit In-Depth, Part 1 // Must recordng file in Share Group Container?
